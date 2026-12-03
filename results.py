@@ -120,6 +120,18 @@ results_d10 = pd.DataFrame({
     "Date": ['20/11/26', '21/11/26', '21/11/26', '21/11/26', '21/11/26', '21/11/26', '21/11/26', '22/11/26', '22/11/26']
 })
 
+results_d11 = pd.DataFrame({
+    "HomeTeam": ['Werder Bremen', 'Mainz', 'Hamburg', 'FC Koln', 'Paderborn', 'Stuttgart', 'Freiburg', 'Hoffenheim', 'Dortmund'],
+    "AwayTeam": ["M'gladbach", 'Union Berlin', 'Bayern Munich', 'Elversberg', 'Schalke 04', 'Ein Frankfurt', 'RB Leipzig', 'Augsburg', 'Leverkusen'],
+    "FTHG": [3, 2, 0, 5, 8, 2, 2, 0, 1],
+    "FTAG": [3, 1, 0, 0, 1, 2, 2, 4, 2],
+    "HTHG": [1, 0, 0, 3, 3, 1, 2, 0, 1],
+    "HTAG": [1, 1, 0, 0, 0, 1, 0, 4, 0],
+    "FTR": ['D', 'H', 'D', 'H', 'H', 'D', 'D', 'A', 'A'],
+    "HTR": ['D', 'A', 'D', 'H', 'H', 'D', 'H', 'A', 'H'],
+    "Date": ['27/11/26', '28/11/26', '28/11/26', '28/11/26', '28/11/26', '28/11/26', '29/11/26', '29/11/26', '29/11/26']
+})
+
 results_empty = pd.DataFrame({
     "HomeTeam": [],
     "AwayTeam": [],
